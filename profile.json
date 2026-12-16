@@ -24,11 +24,6 @@
       "built OPRS, online bus booking for Odisha's state transport (OSRTC)"
     ],
     [
-      "2022.07",
-      "Gigapher",
-      "blockchain developer intern"
-    ],
-    [
       "init",
       "",
       "full-stack developer, Ahmedabad"
@@ -152,22 +147,22 @@
       ]
     },
     {
-      "slug": "chat",
-      "repo": "chatapp_android",
-      "title": "Chat App for Android",
+      "slug": "openclipper",
+      "repo": "openclipper",
+      "title": "OpenClipper",
       "desc": [
-        "Real-time chat with profile editing,",
-        "built on Firebase Auth, Realtime",
-        "Database and Storage."
+        "Self-hosted AI video clipper: local",
+        "transcription, highlight picks, captioned",
+        "9:16 clips. Claude can drive it over MCP."
       ],
       "lang": [
-        "Java",
-        "#b07219"
+        "Python",
+        "#3572A5"
       ],
       "tags": [
-        "android",
-        "firebase",
-        "realtime"
+        "fastapi",
+        "angular",
+        "whisper"
       ]
     }
   ],

@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <img src="./assets/about-light.svg" width="100%" alt="Career: now learning Solidity and Foundry. 2026 software engineer at trackNOW. 2024 built OPRS, the online bus reservation system for OSRTC, at Amnex. 2022 blockchain developer intern at Gigapher."/>
+  <img src="./assets/about-light.svg" width="100%" alt="Career: now learning Solidity and Foundry. 2026 software engineer at trackNOW. 2024 built OPRS, the online bus reservation system for OSRTC, at Amnex."/>
 </picture>
 
 <picture>
@@ -27,5 +27,5 @@
 
 <p align="center">
   <a href="https://github.com/imdesai00/kafka-producer-consumer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-kafka-dark.svg"><img width="49%" src="./assets/project-kafka-light.svg" alt="Kafka Producer-Consumer: ASP.NET Core Web API on .NET 8 that publishes JSON events to Kafka and consumes them by partition and offset."/></picture></a>
-  <a href="https://github.com/imdesai00/chatapp_android"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-chat-dark.svg"><img width="49%" src="./assets/project-chat-light.svg" alt="Chat App for Android: Java with Firebase Auth, Realtime Database and Storage."/></picture></a>
+  <a href="https://github.com/imdesai00/openclipper"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-openclipper-dark.svg"><img width="49%" src="./assets/project-openclipper-light.svg" alt="OpenClipper: self-hosted AI video clipper in Python with local transcription, highlight picks and captioned 9:16 clips, drivable from Claude over MCP."/></picture></a>
 </p>
