@@ -2,12 +2,174 @@
   "name": "HARSH",
   "title": "Harsh Desai",
   "tagline": "Full-stack developer · .NET Core, Angular, PostgreSQL",
-  "meta": "Ahmedabad, India  ·  open to opportunities  ·  moving into smart contracts",
+  "meta": [
+    "Ahmedabad, India",
+    "open to opportunities",
+    "moving into smart contracts"
+  ],
   "about": [
-    ["now",     "HEAD -> main", "learning Solidity and Foundry, moving into smart contract development"],
-    ["2026.07", "trackNOW",     "software engineer: building .NET + Angular apps end to end"],
-    ["2024.02", "Amnex",        "built OPRS, online bus booking for Odisha's state transport (OSRTC)"],
-    ["2022.07", "Gigapher",     "blockchain developer intern"],
-    ["init",    "",             "full-stack developer, Ahmedabad"]
-  ]
+    [
+      "now",
+      "HEAD -> main",
+      "learning Solidity and Foundry, moving into smart contract development"
+    ],
+    [
+      "2026.07",
+      "trackNOW",
+      "software engineer: building .NET + Angular apps end to end"
+    ],
+    [
+      "2024.02",
+      "Amnex",
+      "built OPRS, online bus booking for Odisha's state transport (OSRTC)"
+    ],
+    [
+      "2022.07",
+      "Gigapher",
+      "blockchain developer intern"
+    ],
+    [
+      "init",
+      "",
+      "full-stack developer, Ahmedabad"
+    ]
+  ],
+  "stack": [
+    [
+      "languages",
+      [
+        "C#",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Solidity",
+        "Java",
+        "PHP",
+        "HTML/CSS"
+      ]
+    ],
+    [
+      "frameworks",
+      [
+        ".NET Core",
+        "Angular",
+        "Android",
+        "Node",
+        "Express",
+        "Bootstrap",
+        "Tailwind"
+      ]
+    ],
+    [
+      "data",
+      [
+        "PostgreSQL",
+        "SQL Server",
+        "MySQL",
+        "MongoDB",
+        "SQLite",
+        "Firebase",
+        "Kafka"
+      ]
+    ],
+    [
+      "tools",
+      [
+        "Docker",
+        "Nginx",
+        "Git",
+        "GitHub Actions",
+        "Visual Studio",
+        "VS Code"
+      ]
+    ]
+  ],
+  "stats": {
+    "contributions": 704,
+    "repos": 29,
+    "followers": 3
+  },
+  "languages": [
+    [
+      "C#",
+      12,
+      "#178600"
+    ],
+    [
+      "JavaScript",
+      8,
+      "#f1e05a"
+    ],
+    [
+      "Python",
+      4,
+      "#3572A5"
+    ],
+    [
+      "TypeScript",
+      1,
+      "#3178c6"
+    ],
+    [
+      "HTML",
+      1,
+      "#e34c26"
+    ],
+    [
+      "Java",
+      1,
+      "#b07219"
+    ],
+    [
+      "PHP",
+      1,
+      "#4F5D95"
+    ],
+    [
+      "Dockerfile",
+      1,
+      "#384d54"
+    ]
+  ],
+  "projects": [
+    {
+      "slug": "kafka",
+      "repo": "kafka-producer-consumer",
+      "title": "Kafka Producer-Consumer",
+      "desc": [
+        "ASP.NET Core Web API on .NET 8 that publishes",
+        "JSON events to Kafka and consumes them",
+        "by partition and offset."
+      ],
+      "lang": [
+        "C#",
+        "#178600"
+      ],
+      "tags": [
+        "kafka",
+        ".net 8",
+        "web api"
+      ]
+    },
+    {
+      "slug": "chat",
+      "repo": "chatapp_android",
+      "title": "Chat App for Android",
+      "desc": [
+        "Real-time chat with profile editing,",
+        "built on Firebase Auth, Realtime",
+        "Database and Storage."
+      ],
+      "lang": [
+        "Java",
+        "#b07219"
+      ],
+      "tags": [
+        "android",
+        "firebase",
+        "realtime"
+      ]
+    }
+  ],
+  "login": "imdesai00"
 }
