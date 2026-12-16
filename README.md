@@ -1,4 +1,7 @@
-<img src="./assets/bento.svg" width="100%" alt="Desai Harsh — Full Stack Developer, based in India, open to opportunities. Builds REST APIs, web apps and data layers. Learning Blockchain and DevOps."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Harsh Desai, full-stack developer (.NET Core, Angular, PostgreSQL). Ahmedabad, India. Open to opportunities, moving into smart contract development."/>
+</picture>
 
 <p align="center">
   <a href="mailto:harsh.hd.desai00@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
@@ -7,7 +10,10 @@
   <a href="https://www.linkedin.com/in/harsh-desai-b84281178/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
 </p>
 
-<img src="./assets/terminal.svg" width="100%" alt="whoami: full stack developer. Principles: make it work, make it right, make it fast. Motto: Clean code. Fast APIs. No excuses."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <img src="./assets/about-light.svg" width="100%" alt="Career: now learning Solidity and Foundry. 2026 software engineer at trackNOW. 2024 built OPRS, the online bus reservation system for OSRTC, at Amnex. 2022 blockchain developer intern at Gigapher."/>
+</picture>
 
 <img src="./assets/stack.svg" width="100%" alt="Languages: C#, TypeScript, JavaScript, Java, PHP, HTML, CSS. Frameworks: .NET, Angular, Android, Node, Express, Bootstrap, Tailwind. Data & streaming: SQL Server, PostgreSQL, MySQL, MongoDB, SQLite, Firebase, Kafka. Tools: Docker, Nginx, Git, GitHub, GitHub Actions, Visual Studio, VS Code."/>
 
