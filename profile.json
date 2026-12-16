@@ -1,0 +1,13 @@
+{
+  "name": "HARSH",
+  "title": "Harsh Desai",
+  "tagline": "Full-stack developer · .NET Core, Angular, PostgreSQL",
+  "meta": "Ahmedabad, India  ·  open to opportunities  ·  moving into smart contracts",
+  "about": [
+    ["now",     "HEAD -> main", "learning Solidity and Foundry, moving into smart contract development"],
+    ["2026.07", "trackNOW",     "software engineer: building .NET + Angular apps end to end"],
+    ["2024.02", "Amnex",        "built OPRS, online bus booking for Odisha's state transport (OSRTC)"],
+    ["2022.07", "Gigapher",     "blockchain developer intern"],
+    ["init",    "",             "full-stack developer, Ahmedabad"]
+  ]
+}
