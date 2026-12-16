@@ -84,7 +84,7 @@ def header(p, t):
             if (c, r) in lit:
                 parts.append(cell(x, y, size, t["cells"][4], 0.9 + (c - 7) * 0.045 + r * 0.02))
             else:
-                level = rng.choices([0, 1, 2], weights=[78, 16, 6])[0]
+                level = rng.choices([0, 1], weights=[88, 12])[0]
                 parts.append(cell(x, y, size, t["cells"][level], rng.uniform(0, 0.7)))
     ty = oy + rows * step + 44
     parts.append(text(W // 2, ty, p["title"], t["ink"], 26, 2.5, weight=700, anchor="middle"))
